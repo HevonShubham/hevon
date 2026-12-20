@@ -5,10 +5,10 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://hevon.in"),
   title: {
-    default: "HEVON PROFFEE — Protein Coffee",
+    default: "HEVON Coffee — Something Good Is Brewing",
     template: "%s | HEVON",
   },
-  description: "HEVON. A little more, every day. Discover PROFFEE, explore the first drop and join the waitlist.",
+  description: "Follow HEVON’s coffee story, explore everyday nutrition, and join the early-access list for our first drop.",
   keywords: ["HEVON", "protein drink India", "ready to drink protein", "protein coffee"],
   applicationName: "HEVON",
   appleWebApp: { capable: true, title: "HEVON", statusBarStyle: "default" },
@@ -22,18 +22,16 @@ export const metadata: Metadata = {
     apple: "/icons/hevon-180.png",
   },
   openGraph: {
-    title: "HEVON PROFFEE — Protein Coffee",
-    description: "A little more, every day. Discover HEVON PROFFEE and join the waitlist for the first drop.",
+    title: "HEVON Coffee — Something Good Is Brewing",
+    description: "Discover the coffee story and join the early-access list for HEVON’s first drop.",
     url: "https://hevon.in",
     siteName: "HEVON",
     type: "website",
-    images: [{ url: "/hevon-proffee-concept-v3.webp", width: 1440, height: 1085, alt: "HEVON PROFFEE Protein Coffee — Fuel Your Day" }],
   },
   twitter: {
-    card: "summary_large_image",
-    title: "HEVON PROFFEE — Protein Coffee",
-    description: "A little more, every day. Discover HEVON PROFFEE and join the waitlist for the first drop.",
-    images: ["/hevon-proffee-concept-v3.webp"],
+    card: "summary",
+    title: "HEVON Coffee — Something Good Is Brewing",
+    description: "Discover the coffee story and join the early-access list for HEVON’s first drop.",
   },
 };
 
