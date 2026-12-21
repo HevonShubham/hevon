@@ -8,7 +8,7 @@ import Waitlist from './Waitlist';
 import DiscoverHub from './DiscoverHub';
 import CustomerWorld from './CustomerWorld';
 import Footer from './Footer';
-import { CoffeeChapter, WinterHero } from './CoffeeChapter';
+import { CoffeeChapter, WinterHero, WinterSky } from './CoffeeChapter';
 
 const storageKey = 'hevon-cart-v1';
 export default function Storefront() {
@@ -42,6 +42,7 @@ export default function Storefront() {
   function close() { setOpen(false); cartButton.current?.focus(); }
   function add() { setQuantity(q => Math.min(12, q + 1)); setNotice('Added to your launch cart. No payment or reservation.'); setOpen(true); }
   return <main className="storefront">
+    <WinterSky />
     <div className="store-announcement">HEVON · IMAGINE. ACHIEVE. <a href="#waitlist">Get first-sip updates</a></div>
     <header className="store-header"><a href="#home" aria-label="HEVON home"><Image src="/logo/hevon-wordmark.svg" alt="HEVON" width={132} height={36} priority /></a><nav aria-label="Main navigation"><a href="#shop">{product.available ? "Shop" : "First drop"}</a><a href="#coffee-story">Coffee story</a><a href="#discover">Explore</a></nav><button className="store-menu-toggle" aria-label="Toggle menu" aria-expanded={menuOpen} onClick={()=>setMenuOpen(v=>!v)}>{menuOpen ? <X size={21}/> : <Menu size={21}/>}</button><button ref={cartButton} onClick={() => setOpen(true)} className="store-cart" aria-label={`Open cart, ${quantity} items`}><ShoppingBag size={20}/><span>Cart ({quantity})</span></button></header>{menuOpen && <nav className="store-mobile-menu" aria-label="Mobile navigation">{[["The first drop","#shop"],["Coffee story","#coffee-story"],["Explore & play","#discover"],["Good to know","#faq"],["Join the waitlist","#waitlist"]].map(([label,href])=><a key={href} href={href} onClick={()=>setMenuOpen(false)}>{label}<ArrowRight size={17}/></a>)}</nav>}
     <WinterHero />

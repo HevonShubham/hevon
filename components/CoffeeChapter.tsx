@@ -2,20 +2,24 @@ import styles from './CoffeeChapter.module.css';
 import Image from 'next/image';
 import { product } from '@/lib/store';
 
+export function WinterSky() {
+  return <div className={styles.snowSky} aria-hidden="true" />;
+}
+
 export function WinterHero() {
   return (
     <section id="home" className={styles.hero} aria-labelledby="winter-title">
       <div className={styles.heroCopy}>
         <p className={styles.kicker}>HEVON · THE FIRST SIP</p>
         <h1 id="winter-title">New year.<br /> New reason to sip.</h1>
-        <p>If the snow smells like coffee, B4 knows something. Follow the falling beans for a hint at what HEVON is brewing. The bottle stays under wraps—for now.</p>
+        <p>Before the clock strikes midnight, follow the falling coffee beans. They’re the first clue to what HEVON is brewing. The bottle stays under wraps—for now.</p>
         <div className={styles.actions}>
           <a href="#coffee-clues">Open the first clue</a>
           <a href="#waitlist">Join early access</a>
         </div>
       </div>
       <div className={styles.art}>
-        <Image src="/campaign/hevon-b4-first-sip.webp" alt="A smiling B4 reaches for a coffee bean under falling snow and golden stars" width={1024} height={1536} sizes="(max-width: 800px) 100vw, 42vw" className={styles.character} />
+        <Image src="/campaign/hevon-winter-first-sip.webp" alt="HEVON’s smiling character reaches for a coffee bean under falling snow and golden stars" width={1024} height={1536} sizes="(max-width: 800px) 100vw, 42vw" className={styles.character} />
       </div>
     </section>
   );
@@ -24,8 +28,9 @@ export function WinterHero() {
 export function CoffeeChapter() {
   return (
     <>
-      <section id="coffee-clues" className={styles.reveal} aria-labelledby="clues-title">
-        <p className={styles.kicker}>A NOTE FROM B4</p>
+      <section id="coffee-clues" className={`${styles.reveal} ${styles.beanSection}`} aria-labelledby="clues-title">
+        <div className={styles.beanSky} aria-hidden="true"><i/><i/><i/><i/><i/></div>
+        <p className={styles.kicker}>THE MIDNIGHT COFFEE TRAIL</p>
         <h2 id="clues-title">Three clues. No spoilers.</h2>
         <div className={styles.clues}>
           <details><summary>The familiar smell</summary><p>You know it before the first sip. Coffee is where this story begins.</p></details>

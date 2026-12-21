@@ -31,3 +31,17 @@
 .clues details:last-child { border-bottom:1px solid #ffdeb755; }
 .clues summary { cursor:pointer; font-weight:750; padding:.35rem 0; }
 .clues details p { line-height:1.7; margin-top:.75rem; color:#ffe2c7; }
+.snowSky { pointer-events:none; position:fixed; inset:0; z-index:34; overflow:hidden; }
+.snowSky::before,.snowSky::after { content:""; position:absolute; inset:-240px 0 0; background-image:radial-gradient(circle at 18px 30px,#fff 0 2px,#7785b54d 2.5px 3.5px,transparent 4px),radial-gradient(circle at 98px 120px,#fff9 0 1.5px,#7785b54d 2px 3px,transparent 3.5px),radial-gradient(circle at 142px 74px,#ffd48a 0 1.5px,transparent 3px); background-size:177px 240px; opacity:.57; animation:snowfall 15s linear infinite; }
+.snowSky::after { background-position:73px 92px; opacity:.34; animation-duration:24s; animation-delay:-9s; }
+@keyframes snowfall { to { transform:translateY(240px); } }
+.hero,.beanSection { background:radial-gradient(ellipse at 100% 0%,#373066,#181437 59%,#171325); }
+.beanSection { position:relative; isolation:isolate; overflow:hidden; }
+.beanSky { position:absolute; inset:0; pointer-events:none; z-index:-1; opacity:.52; mask-image:linear-gradient(to right,transparent 48%,#000 85%); }
+.beanSky i { position:absolute; top:-2rem; left:var(--x,90%); width:1.1rem; height:1.7rem; border-radius:48%; background:linear-gradient(120deg,#d48a4c,#783916 49%,#2f150c 52%,#a4592d 59%,#663018); animation:beans 10s linear infinite; animation-delay:var(--delay,-2s); }
+.beanSky i:nth-child(2) { --x:75%; --delay:-7s; }
+.beanSky i:nth-child(3) { --x:95%; --delay:-4s; }
+.beanSky i:nth-child(4) { --x:84%; --delay:-9s; }
+.beanSky i:nth-child(5) { --x:68%; --delay:-5s; }
+@keyframes beans { to { transform:translate(-3rem,50rem) rotate(330deg); } }
+@media(prefers-reduced-motion:reduce) { .snowSky::before,.snowSky::after,.beanSky i { animation:none; } }
