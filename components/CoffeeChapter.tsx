@@ -6,16 +6,16 @@ export function WinterHero() {
   return (
     <section id="home" className={styles.hero} aria-labelledby="winter-title">
       <div className={styles.heroCopy}>
-        <p className={styles.kicker}>HEVON · THE DECEMBER EDIT</p>
-        <h1 id="winter-title">Something good<br /> is brewing.</h1>
-        <p>Merry Christmas and a happy New Year from HEVON. Here’s to coffee with good company, a little time to slow down, and something new to look forward to.</p>
+        <p className={styles.kicker}>HEVON · THE FIRST SIP</p>
+        <h1 id="winter-title">New year.<br /> New reason to sip.</h1>
+        <p>If the snow smells like coffee, B4 knows something. Follow the falling beans for a hint at what HEVON is brewing. The bottle stays under wraps—for now.</p>
         <div className={styles.actions}>
           <a href="#coffee-clues">Open the first clue</a>
           <a href="#waitlist">Join early access</a>
         </div>
       </div>
       <div className={styles.art}>
-        <Image src="/campaign/hevon-b4.webp" alt="HEVON’s character B4, wearing white glasses and the orange crescent" width={720} height={1080} sizes="(max-width: 800px) 90vw, 40vw" className={styles.character} />
+        <Image src="/campaign/hevon-b4-first-sip.webp" alt="A smiling B4 reaches for a coffee bean under falling snow and golden stars" width={1024} height={1536} sizes="(max-width: 800px) 100vw, 42vw" className={styles.character} />
       </div>
     </section>
   );
@@ -25,7 +25,7 @@ export function CoffeeChapter() {
   return (
     <>
       <section id="coffee-clues" className={styles.reveal} aria-labelledby="clues-title">
-        <p className={styles.kicker}>B4’S DECEMBER NOTE</p>
+        <p className={styles.kicker}>A NOTE FROM B4</p>
         <h2 id="clues-title">Three clues. No spoilers.</h2>
         <div className={styles.clues}>
           <details><summary>The familiar smell</summary><p>You know it before the first sip. Coffee is where this story begins.</p></details>
